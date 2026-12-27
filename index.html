@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1minuteReport: Kenya news and football</title>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header><div class="wrap">
+<h1><b>1</b>minuteReport</h1>
+<nav><button data-f="All">Top stories</button><button data-f="News">News</button><button data-f="Football">Football</button><button data-f="Sports">Sports</button></nav>
+</div></header>
+<main class="wrap grid" id="list"></main>
+<footer>© 1minuteReport. Kenya in one minute.<br><a href="#admin" id="adm">Editor login</a></footer>
+<section class="panel" id="admin" hidden>
+<div id="login"><input id="em" type="email" placeholder="Email"><input id="pw" type="password" placeholder="Password"><button id="in">Log in</button></div>
+<div id="writer" hidden><select id="ty"><option>News</option><option>Football</option><option>Sports</option></select><input id="ti" placeholder="Headline"><input id="su" placeholder="Short summary"><textarea id="bo" rows="6" placeholder="Full story"></textarea><input id="so" placeholder="Source link (https://...)"><label>Photo (under 5 MB)<input id="ph" type="file" accept="image/jpeg,image/png,image/webp"></label><button id="pub">Publish</button><button id="out">Log out</button></div>
+<p id="msg" role="status"></p>
+</section>
+<script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4/dist/umd/supabase.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
